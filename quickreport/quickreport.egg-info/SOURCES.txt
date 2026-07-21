@@ -1,0 +1,15 @@
+LICENSE
+README.md
+pyproject.toml
+quickreport/__init__.py
+quickreport/analyzer.py
+quickreport/cli.py
+quickreport/renderer.py
+quickreport/report.py
+quickreport.egg-info/PKG-INFO
+quickreport.egg-info/SOURCES.txt
+quickreport.egg-info/dependency_links.txt
+quickreport.egg-info/entry_points.txt
+quickreport.egg-info/requires.txt
+quickreport.egg-info/top_level.txt
+tests/test_quickreport.py
